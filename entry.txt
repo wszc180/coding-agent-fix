@@ -1,0 +1,1 @@
+Before writing a single line of code, restate the task in your own words, list every assumption you are making, and run the smallest test that could prove you wrong.
